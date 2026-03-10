@@ -1,0 +1,62 @@
+body, html {
+  scroll-behavior: smooth;
+  margin:0;
+  padding:0;
+  font-family: 'Syne Mono', monospace;
+  max-width: 100%;
+  cursor: default;
+}
+
+.lights-container {
+	/*background: pink;*/
+	margin: auto;
+	width: 80vw;
+	height: 70vh;
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+}
+
+.light-outer {
+	background: #212121;
+	height: 20vh;
+	width: 20vh;
+	border-radius: 10%;
+	margin: auto;
+}
+
+.red-light {
+	background: black;
+	height: 70%;
+	width: 70%;
+	border-radius: 50%;
+	margin: auto;
+	margin-top: 15%;
+}
+.on {
+	background: red;
+}
+
+.info-container {
+	width: 100vw;
+	height: 30vh;
+	/*background: pink;*/
+	text-align: center;
+	font-size: 2em;
+}
+
+.instructions {
+	margin: auto;
+	padding: 1%;
+}
+
+.results {
+	width: 30vw;
+	margin: auto;
+	vertical-align: middle;
+}
+
+#result {
+	font-size: 3em;
+	font-weight: bold;
+}
